@@ -19,7 +19,7 @@
             "open_issues": 55,
             "owner": "PKU-YuanGroup",
             "repo": "Helios",
-            "stars": 2289,
+            "stars": 2290,
             "topics": [
               "acceleration",
               "diffusion",
@@ -61,7 +61,7 @@
             "open_issues": 117,
             "owner": "zai-org",
             "repo": "CogVideo",
-            "stars": 13236,
+            "stars": 13243,
             "topics": [
               "cogvideox",
               "image-to-video",
@@ -89,7 +89,7 @@
             "open_issues": 268,
             "owner": "PKU-YuanGroup",
             "repo": "Open-Sora-Plan",
-            "stars": 12201,
+            "stars": 12202,
             "topics": []
           },
           "first_seen": "2026-08-28T22:28:49.395Z"
@@ -110,7 +110,7 @@
             "open_issues": 268,
             "owner": "PKU-YuanGroup",
             "repo": "Open-Sora-Plan",
-            "stars": 12201,
+            "stars": 12202,
             "topics": []
           },
           "first_seen": "2026-08-28T22:28:49.395Z"
@@ -131,7 +131,7 @@
             "open_issues": 15,
             "owner": "hpcaitech",
             "repo": "Open-Sora",
-            "stars": 29969,
+            "stars": 29976,
             "topics": []
           },
           "first_seen": "2026-08-28T22:28:49.395Z"
@@ -152,7 +152,7 @@
             "open_issues": 15,
             "owner": "hpcaitech",
             "repo": "Open-Sora",
-            "stars": 29969,
+            "stars": 29976,
             "topics": []
           },
           "first_seen": "2026-08-28T22:28:49.395Z"
@@ -173,7 +173,7 @@
             "open_issues": 337,
             "owner": "Stability-AI",
             "repo": "generative-models",
-            "stars": 27348,
+            "stars": 27351,
             "topics": []
           },
           "first_seen": "2026-08-28T22:28:49.395Z"
@@ -191,10 +191,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-26T07:03:22Z",
-            "open_issues": 27,
+            "open_issues": 26,
             "owner": "modelscope",
             "repo": "modelscope",
-            "stars": 9235,
+            "stars": 9239,
             "topics": [
               "cv",
               "deep-learning",
@@ -251,7 +251,7 @@
             "open_issues": 77,
             "owner": "AILab-CVC",
             "repo": "VideoCrafter",
-            "stars": 5118,
+            "stars": 5122,
             "topics": [
               "image-to-video",
               "text-to-video",
@@ -394,7 +394,7 @@
                     "open_issues": 14,
                     "owner": "PKU-YuanGroup",
                     "repo": "OpenS2V-Nexus",
-                    "stars": 234,
+                    "stars": 235,
                     "topics": [
                       "aigc",
                       "benchmark",
@@ -491,7 +491,7 @@
                     "open_issues": 41,
                     "owner": "snap-research",
                     "repo": "Panda-70M",
-                    "stars": 709,
+                    "stars": 710,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T22:28:49.395Z"
@@ -582,7 +582,7 @@
                     "open_issues": 14,
                     "owner": "PKU-YuanGroup",
                     "repo": "OpenS2V-Nexus",
-                    "stars": 234,
+                    "stars": 235,
                     "topics": [
                       "aigc",
                       "benchmark",
@@ -700,7 +700,7 @@
                     "open_issues": 75,
                     "owner": "Vchitect",
                     "repo": "VBench",
-                    "stars": 1863,
+                    "stars": 1865,
                     "topics": [
                       "aigc",
                       "benchmark",
@@ -790,7 +790,7 @@
                     "open_issues": 55,
                     "owner": "PKU-YuanGroup",
                     "repo": "Helios",
-                    "stars": 2289,
+                    "stars": 2290,
                     "topics": [
                       "acceleration",
                       "diffusion",
@@ -883,7 +883,7 @@
                     "open_issues": 117,
                     "owner": "zai-org",
                     "repo": "CogVideo",
-                    "stars": 13236,
+                    "stars": 13243,
                     "topics": [
                       "cogvideox",
                       "image-to-video",
@@ -911,7 +911,7 @@
                     "open_issues": 10,
                     "owner": "PKU-YuanGroup",
                     "repo": "MagicTime",
-                    "stars": 1336,
+                    "stars": 1337,
                     "topics": [
                       "diffusion-models",
                       "long-video-generation",
@@ -941,7 +941,7 @@
                     "open_issues": 77,
                     "owner": "AILab-CVC",
                     "repo": "VideoCrafter",
-                    "stars": 5118,
+                    "stars": 5122,
                     "topics": [
                       "image-to-video",
                       "text-to-video",
@@ -1080,7 +1080,7 @@
                     "open_issues": 337,
                     "owner": "Stability-AI",
                     "repo": "generative-models",
-                    "stars": 27348,
+                    "stars": 27351,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T22:28:49.395Z"
@@ -1127,7 +1127,7 @@
                     "open_issues": 77,
                     "owner": "AILab-CVC",
                     "repo": "VideoCrafter",
-                    "stars": 5118,
+                    "stars": 5122,
                     "topics": [
                       "image-to-video",
                       "text-to-video",
@@ -1178,7 +1178,7 @@
                     "open_issues": 77,
                     "owner": "AILab-CVC",
                     "repo": "VideoCrafter",
-                    "stars": 5118,
+                    "stars": 5122,
                     "topics": [
                       "image-to-video",
                       "text-to-video",
@@ -1254,7 +1254,7 @@
                     "open_issues": 26,
                     "owner": "showlab",
                     "repo": "MotionDirector",
-                    "stars": 1067,
+                    "stars": 1068,
                     "topics": [
                       "diffusion-models",
                       "motion-customization",
@@ -1324,7 +1324,7 @@
                     "open_issues": 23,
                     "owner": "Vchitect",
                     "repo": "LaVie",
-                    "stars": 950,
+                    "stars": 951,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T22:28:49.395Z"
@@ -1431,10 +1431,10 @@
                     "language": "Python",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-26T07:03:22Z",
-                    "open_issues": 27,
+                    "open_issues": 26,
                     "owner": "modelscope",
                     "repo": "modelscope",
-                    "stars": 9235,
+                    "stars": 9239,
                     "topics": [
                       "cv",
                       "deep-learning",
@@ -1503,10 +1503,10 @@
                     "language": "Python",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-26T07:03:22Z",
-                    "open_issues": 27,
+                    "open_issues": 26,
                     "owner": "modelscope",
                     "repo": "modelscope",
-                    "stars": 9235,
+                    "stars": 9239,
                     "topics": [
                       "cv",
                       "deep-learning",
@@ -1557,7 +1557,7 @@
                     "open_issues": 117,
                     "owner": "zai-org",
                     "repo": "CogVideo",
-                    "stars": 13236,
+                    "stars": 13243,
                     "topics": [
                       "cogvideox",
                       "image-to-video",
@@ -1989,7 +1989,7 @@
                     "open_issues": 0,
                     "owner": "CVG-Bonn",
                     "repo": "EgoControl",
-                    "stars": 31,
+                    "stars": 32,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T22:28:49.395Z"
@@ -2061,7 +2061,7 @@
                     "open_issues": 93,
                     "owner": "Tencent",
                     "repo": "MimicMotion",
-                    "stars": 2696,
+                    "stars": 2697,
                     "topics": [
                       "diffusion-models",
                       "video-generation"
@@ -2262,7 +2262,7 @@
                     "open_issues": 7,
                     "owner": "quanhaol",
                     "repo": "MagicMotion",
-                    "stars": 192,
+                    "stars": 193,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T22:28:49.395Z"
@@ -2283,7 +2283,7 @@
                     "open_issues": 4,
                     "owner": "LPengYang",
                     "repo": "MotionClone",
-                    "stars": 643,
+                    "stars": 653,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T22:28:49.395Z"
@@ -2304,7 +2304,7 @@
                     "open_issues": 11,
                     "owner": "alibaba",
                     "repo": "Tora",
-                    "stars": 1245,
+                    "stars": 1246,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T22:28:49.395Z"
@@ -2441,7 +2441,7 @@
                     "open_issues": 115,
                     "owner": "fudan-generative-vision",
                     "repo": "hallo",
-                    "stars": 8676,
+                    "stars": 8677,
                     "topics": [
                       "face-animation",
                       "image-animation",
@@ -2901,7 +2901,7 @@
                     "open_issues": 36,
                     "owner": "microsoft",
                     "repo": "i-Code",
-                    "stars": 1695,
+                    "stars": 1696,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T22:28:49.395Z"
@@ -3235,7 +3235,7 @@
                     "open_issues": 37,
                     "owner": "sczhou",
                     "repo": "Upscale-A-Video",
-                    "stars": 1485,
+                    "stars": 1484,
                     "topics": [
                       "aigc-enhancement",
                       "deflicker",
@@ -3841,7 +3841,7 @@
                     "open_issues": 41,
                     "owner": "omerbt",
                     "repo": "TokenFlow",
-                    "stars": 1710,
+                    "stars": 1711,
                     "topics": [
                       "iclr2024",
                       "stable-diffusion",
@@ -4070,7 +4070,7 @@
                     "open_issues": 37,
                     "owner": "showlab",
                     "repo": "Tune-A-Video",
-                    "stars": 4352,
+                    "stars": 4351,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T22:28:49.395Z"
@@ -4660,7 +4660,7 @@
                     "open_issues": 103,
                     "owner": "facebookresearch",
                     "repo": "co-tracker",
-                    "stars": 5218,
+                    "stars": 5222,
                     "topics": [
                       "optical-flow",
                       "point-tracking",
@@ -4830,7 +4830,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T02:41:04.995Z",
+    "last_updated": "2026-12-02T10:59:42.300Z",
     "original_repository_info": {
       "archived": false,
       "description": "[CSUR] A Survey on Video Diffusion Models",
